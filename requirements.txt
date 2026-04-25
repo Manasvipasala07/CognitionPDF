@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+PyMuPDF
+networkx
+pydantic
+python-multipart
+google-genai
+numpy
+scikit-learn
+python-dotenv
+pinecone-client
+sentence-transformers
+langchain
