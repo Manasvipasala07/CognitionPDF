@@ -8,6 +8,6 @@ google-genai
 numpy
 scikit-learn
 python-dotenv
-pinecone-client
+pinecone
 sentence-transformers
 langchain
